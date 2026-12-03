@@ -1,0 +1,58 @@
+{
+  "SYNTHETIC_TEST_ONLY": true,
+  "seed": 123,
+  "generated_policies": 6500,
+  "tariff": {
+    "model": "age_selected_per_claim_v2",
+    "base_frequency": 0.3343504824474089,
+    "base_severity": 4339.199711285539,
+    "frequency_features": [
+      "DrivAgeBand",
+      "BonusMalusStep",
+      "logDensityCentered"
+    ],
+    "severity_features": [
+      "DrivAgeBand"
+    ],
+    "frequency_cut": 25,
+    "severity_cut": 30,
+    "parameters": 6,
+    "calibration_body": 1.0005470775096659,
+    "excess_per_claim": 626.4096382494906,
+    "cap": 13534.55039939976,
+    "quantile": 0.995,
+    "train_claims": 776,
+    "rejected": {
+      "frequency": [],
+      "severity": []
+    }
+  },
+  "metrics": {
+    "train": {
+      "relative_rmse": 0.11397338805314389,
+      "relative_bias": 0.08885154380051308,
+      "ae": 1.0,
+      "gini": 0.21751842022848478,
+      "poisson_deviance": 0.568611413302349,
+      "tweedie_deviance": 163.03964459363522,
+      "policies": 5200,
+      "observed_loss": 3461432.810303015,
+      "expected_loss": 3461432.810303015,
+      "expected_count": 776.0000000000002,
+      "observed_count": 776
+    },
+    "test": {
+      "relative_rmse": 0.11496691129418699,
+      "relative_bias": 0.08925759551698086,
+      "ae": 0.7564976587431003,
+      "gini": 0.1554409767886058,
+      "poisson_deviance": 0.5482190083785846,
+      "tweedie_deviance": 148.13041549703775,
+      "policies": 1300,
+      "observed_loss": 660787.5470175724,
+      "expected_loss": 873482.6068271678,
+      "expected_count": 195.16126620072845,
+      "observed_count": 173
+    }
+  }
+}

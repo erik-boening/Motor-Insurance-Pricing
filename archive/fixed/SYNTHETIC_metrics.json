@@ -1,0 +1,54 @@
+{
+  "SYNTHETIC_TEST_ONLY": true,
+  "model": "reduced_per_claim_v1",
+  "seed": 123,
+  "generated_policies": 6500,
+  "frequency_features": [
+    "DrivAgeBand",
+    "BonusMalusStep",
+    "logDensityCentered"
+  ],
+  "severity_features": [
+    "DrivAgeBand"
+  ],
+  "tariff": {
+    "base_frequency": 0.1434152441973183,
+    "base_severity": 3971.469672821834,
+    "calibration_body": 0.9999999999999866,
+    "excess_per_claim": 626.4096382494906,
+    "cap": 13534.55039939976,
+    "quantile": 0.995,
+    "age_reference": "31-40",
+    "train_claims": 776
+  },
+  "metrics": {
+    "train": {
+      "relative_rmse": 0.14410795096661813,
+      "relative_bias": 0.0884651726437021,
+      "ae": 0.9999999999999988,
+      "gini": 0.21675251098769566,
+      "poisson_deviance": 0.5674373553041796,
+      "tweedie_deviance": 163.06735452737976,
+      "policies": 5200,
+      "observed_claims": 776,
+      "observed_loss": 3461432.810303015,
+      "expected_count": 776.0000000000061,
+      "expected_body": 2975338.93102141,
+      "expected_tail": 486093.87928160856
+    },
+    "test": {
+      "relative_rmse": 0.148009350372443,
+      "relative_bias": 0.09328274551870755,
+      "ae": 0.7540845597515755,
+      "gini": 0.1634929261992909,
+      "poisson_deviance": 0.5452465865655477,
+      "tweedie_deviance": 148.04460978964624,
+      "policies": 1300,
+      "observed_claims": 173,
+      "observed_loss": 660787.5470175724,
+      "expected_count": 195.93228490953197,
+      "expected_body": 753543.9123545255,
+      "expected_tail": 122733.87171157607
+    }
+  }
+}

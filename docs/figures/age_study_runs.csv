@@ -1,0 +1,251 @@
+n,seed,method,frequency,severity,frequency_cut,severity_cut,parameters,rejected_frequency,rejected_severity,relative_rmse,ae
+6500,5065000,cv_1se,"(('DrivAgeBand', 'BonusMalusStep'), None)","((), None)",,,10,0,0,0.1286136766361073,1.475480047787802
+6500,5065000,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.0394469299011835,1.4827452605570648
+6500,5065000,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('VehBrandGroup',), None)",,,13,0,0,0.086683137449307,1.4809517949098734
+6500,5065000,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0894485458438344,1.4826076461072086
+6500,5065000,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1304066491576828,1.4793789709226566
+6500,5065001,cv_1se,"(('DrivAgeBand',), None)","((), None)",,,9,0,0,0.1918828440668474,0.81352922215439
+6500,5065001,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.0285124049100562,0.8156120177980509
+6500,5065001,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'RegionGroup'), None)","(('BonusMalusStep',), None)",,,14,0,0,0.1407732562072464,0.8076156350822326
+6500,5065001,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1210274512144186,0.8063606661084433
+6500,5065001,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1325908815436669,0.808867780215198
+6500,5065002,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","((), None)",,,13,0,0,0.1812194618416289,0.7997613218456168
+6500,5065002,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.1220688466497587,0.7963089783455402
+6500,5065002,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehPowerBand'), None)","(('logDensityCentered',), None)",,,15,0,0,0.1976380631655598,0.7967067997275905
+6500,5065002,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1390198165542528,0.798086779473944
+6500,5065002,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1989338294498269,0.7964393559435733
+6500,5065003,cv_1se,"(('DrivAgeBand', 'BonusMalusStep'), None)","((), None)",,,10,0,0,0.1662270780824259,0.944696221205321
+6500,5065003,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.1504737584306764,0.9422863124884292
+6500,5065003,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'RegionGroup'), None)","(('RegionGroup',), None)",,,15,0,0,0.1601022430261611,0.9419327608514692
+6500,5065003,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1555139423791959,0.9416015421228244
+6500,5065003,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1805255005517028,0.9340828585711796
+6500,5065004,cv_1se,"(('DrivAgeBand',), None)","(('logDensityCentered',), None)",,,10,0,0,0.2658754249508767,1.0545456259836672
+6500,5065004,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('logDensityCentered',), None)",25.0,,6,0,0,0.0932091933728155,1.0586956687780662
+6500,5065004,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('logDensityCentered',), None)",,,12,0,0,0.119593992559625,1.0576328334616392
+6500,5065004,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1061273033766795,1.055482393010306
+6500,5065004,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1376657148178907,1.057199601697634
+6500,5065005,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.1862317791797234,0.8664651002233825
+6500,5065005,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.1540181478610397,0.8692242305970871
+6500,5065005,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)","(('BonusMalusStep',), None)",,,13,0,0,0.2084818790039971,0.865429278555598
+6500,5065005,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1792607553131102,0.8666910583173866
+6500,5065005,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.2268395979594847,0.8704141004634052
+6500,5065006,cv_1se,"(('DrivAgeBand',), None)","(('VehGas',), None)",,,10,0,0,0.1644301394355576,0.8529049617967972
+6500,5065006,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 20)",25.0,20.0,6,0,0,0.0692837418720939,0.8527848473466301
+6500,5065006,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'RegionGroup'), None)","(('RegionGroup',), None)",,,15,0,0,0.0912549871484609,0.8523137343673292
+6500,5065006,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1226537688554904,0.852796533179683
+6500,5065006,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1451833628258277,0.8536800796829902
+6500,5065007,cv_1se,"(('DrivAgeBand',), None)","((), None)",,,9,0,0,0.2132525720212636,1.8437155418684723
+6500,5065007,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.0990642557184388,1.845746562964212
+6500,5065007,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('BonusMalusStep', 'logDensityCentered'), None)",,,13,0,0,0.1629555294400446,1.8491113915484487
+6500,5065007,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1773363728347299,1.8459025596232093
+6500,5065007,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1865670038473137,1.8487711324336935
+6500,5065008,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('BonusMalusStep',), None)",,,12,0,0,0.1552230429348231,0.7228445852438806
+6500,5065008,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.1420493107127045,0.7242204158299588
+6500,5065008,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehPowerBand'), None)","(('BonusMalusStep',), None)",,,15,0,0,0.1785030815410486,0.7278425706007405
+6500,5065008,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.138938603878206,0.7247504661724375
+6500,5065008,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1865704187377832,0.7299266709036281
+6500,5065009,cv_1se,"(('DrivAgeBand',), None)","((), None)",,,9,0,0,0.2073967114657814,0.7619995234209275
+6500,5065009,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0427035194527596,0.7737129979932406
+6500,5065009,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehPowerBand'), None)","((), None)",,,14,0,0,0.182260752115611,0.7712816474262518
+6500,5065009,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1742974536124129,0.7696349397762018
+6500,5065009,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.2190517590582524,0.7701319149340263
+6500,5065010,cv_1se,"(('DrivAgeBand', 'BonusMalusStep'), None)","((), None)",,,10,0,0,0.1998767002802007,1.1250559988168922
+6500,5065010,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 20)",25.0,20.0,6,0,0,0.154130043537862,1.1232115562232383
+6500,5065010,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","((), None)",,,13,0,0,0.2153120951300011,1.120714350613223
+6500,5065010,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1736131706302336,1.1212140766155327
+6500,5065010,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.2154091684748519,1.1233270228963417
+6500,5065011,cv_1se,"(('DrivAgeBand', 'logDensityCentered'), None)","((), None)",,,10,0,0,0.2204873828595002,0.8055328676639577
+6500,5065011,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.1186116758868748,0.8023833336960963
+6500,5065011,cv_min,"(('DrivAgeBand', 'logDensityCentered'), None)","(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)",,,20,0,0,0.2007155673956099,0.8051567289037348
+6500,5065011,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1636155743750888,0.8042542058594311
+6500,5065011,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1787591609176803,0.8053824414534143
+6500,5065012,cv_1se,"(('DrivAgeBand', 'BonusMalusStep'), None)","((), None)",,,10,0,0,0.1523518202689354,0.8964341079302973
+6500,5065012,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 30)",25.0,30.0,6,0,0,0.0702625144885185,0.8963930064501083
+6500,5065012,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1275605205461202,0.9012827234659012
+6500,5065012,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1275605205461202,0.9012827234659012
+6500,5065012,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1584699568470512,0.9010112912331268
+6500,5065013,cv_1se,"(('DrivAgeBand', 'logDensityCentered'), None)","((), None)",,,10,0,0,0.1415234531309761,0.8684464161684925
+6500,5065013,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.0706213935902167,0.8702242342420199
+6500,5065013,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)","(('BonusMalusStep',), None)",,,13,0,0,0.1042215645644242,0.8706507640864798
+6500,5065013,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1204118316813072,0.8689763485971964
+6500,5065013,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1424655207303134,0.87093211725084
+6500,5065014,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.0848532588354351,1.5209274612514112
+6500,5065014,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0449790174934067,1.5164696816146943
+6500,5065014,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)","((), None)",,,12,0,0,0.1029174940022936,1.524345370616985
+6500,5065014,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1162121609146576,1.5176909278121713
+6500,5065014,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1537427143633771,1.5201901177744752
+6500,5065015,cv_1se,"(('DrivAgeBand',), None)","((), None)",,,9,0,0,0.2656248514897828,0.6507381637609897
+6500,5065015,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.1631691602054733,0.6537526020702354
+6500,5065015,cv_min,"(('DrivAgeBand', 'BonusMalusStep'), None)","(('VehPowerBand',), None)",,,13,0,0,0.2195968024565996,0.6557232115938202
+6500,5065015,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.176549833225057,0.6568835617028851
+6500,5065015,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.2094741877662338,0.6535771075487881
+6500,5065016,cv_1se,"(('DrivAgeBand', 'logDensityCentered'), None)","((), None)",,,10,0,1,0.5868341897344264,0.6974939931446371
+6500,5065016,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,1,0.558665140778185,0.696240101772198
+6500,5065016,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehAgeBand'), None)","(('VehPowerBand',), None)",,,18,0,1,0.8285322683374444,0.6870133728383349
+6500,5065016,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,1,0.7256673045693726,0.7054156573131796
+6500,5065016,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,1,0.8037590963497244,0.7013801803652531
+6500,5065017,cv_1se,"(('DrivAgeBand', 'BonusMalusStep'), None)","((), None)",,,10,0,0,0.1485096243409331,0.8691762709567626
+6500,5065017,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.0844448691487747,0.8668727426238366
+6500,5065017,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'RegionGroup'), None)","(('BonusMalusStep',), None)",,,14,0,0,0.1676825121727812,0.869872395502274
+6500,5065017,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1499231487136786,0.8661148314587723
+6500,5065017,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.2067285620599624,0.8658127810825766
+6500,5065018,cv_1se,"(('DrivAgeBand',), None)","(('logDensityCentered',), None)",,,10,0,0,0.2156058275038194,1.0840714736251853
+6500,5065018,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('logDensityCentered',), None)",25.0,,6,0,0,0.1989328178433087,1.0809656896354862
+6500,5065018,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehPowerBand'), None)","(('logDensityCentered',), None)",,,15,0,0,0.216668956557311,1.078377270036999
+6500,5065018,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.2058064893447858,1.08106030297468
+6500,5065018,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.2376873878947503,1.0831204193901671
+6500,5065019,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.1123382136272901,0.865785777332344
+6500,5065019,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.0436717450376579,0.861687002419062
+6500,5065019,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('VehGas',), None)",,,12,0,0,0.1194558794628727,0.866506083481629
+6500,5065019,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1332390717010946,0.8667116068107704
+6500,5065019,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1630236210094465,0.8636457645615682
+6500,5065020,cv_1se,"(('DrivAgeBand', 'BonusMalusStep'), None)","(('VehAgeBand',), None)",,,14,0,0,0.3754707749182387,0.5987101240343919
+6500,5065020,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.2845730719121273,0.5919516764865759
+6500,5065020,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehPowerBand'), None)","(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehAgeBand'), None)",,,27,0,0,0.3243306263082903,0.5970047857452545
+6500,5065020,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.290472790378766,0.5935727966819787
+6500,5065020,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.3309369795953044,0.5994656871566119
+6500,5065021,cv_1se,"(('DrivAgeBand',), None)","((), None)",,,9,0,0,0.1712112655776132,1.17103882353449
+6500,5065021,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0859484830758014,1.184812393393749
+6500,5065021,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand', 'logDensityCentered'), None)",,,19,0,0,0.1255243434848353,1.1771086490185056
+6500,5065021,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1040346871752819,1.1806329727342744
+6500,5065021,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1175301912272928,1.1772953357535438
+6500,5065022,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.2021548632899336,0.9882485301364272
+6500,5065022,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), 40)",,40.0,12,0,0,0.2133590950836951,0.9870430048981468
+6500,5065022,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('logDensityCentered',), None)",,,12,0,0,0.2107466660268316,0.9889312781411564
+6500,5065022,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.2342289653781541,0.9882191939103172
+6500,5065022,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.2481572935258365,0.985296907420672
+6500,5065023,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1254297590347871,0.8551817440310342
+6500,5065023,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.1063334119753776,0.8560887197753793
+6500,5065023,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1254297590347871,0.8551817440310342
+6500,5065023,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1254297590347871,0.8551817440310342
+6500,5065023,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1621710266751806,0.85861733913614
+6500,5065024,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","((), None)",,,13,0,0,0.158298005924165,0.8555834386432055
+6500,5065024,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 40)",25.0,40.0,6,0,0,0.0989214444847152,0.8495712457002766
+6500,5065024,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","(('VehGas',), None)",,,14,0,0,0.1637925483138087,0.8542599833248204
+6500,5065024,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1307383716397286,0.8518351743185275
+6500,5065024,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.191970732949637,0.8563138611684928
+6500,5065025,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('logDensityCentered',), None)",,,12,0,0,0.1724797841341795,1.2785523517564013
+6500,5065025,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('logDensityCentered',), None)",25.0,,6,0,0,0.1129117739661903,1.2815135026158488
+6500,5065025,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehPowerBand'), None)","(('logDensityCentered',), None)",,,15,0,0,0.1990211406964195,1.280825585476156
+6500,5065025,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1888175549603174,1.2819363093996936
+6500,5065025,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.232023319066056,1.2811999196523756
+6500,5065026,cv_1se,"(('DrivAgeBand',), None)","((), None)",,,9,0,0,0.1621961060617884,1.1174455334403708
+6500,5065026,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.0849711575894917,1.116843275174571
+6500,5065026,cv_min,"(('DrivAgeBand', 'logDensityCentered'), None)","(('VehBrandGroup',), None)",,,12,0,0,0.140930395249051,1.1170245845532143
+6500,5065026,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1015520795664158,1.115795706225444
+6500,5065026,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1304942336998425,1.122098408267734
+6500,5065027,cv_1se,"(('DrivAgeBand', 'BonusMalusStep'), None)","((), None)",,,10,0,0,0.1757939148370571,1.3688272319464012
+6500,5065027,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.1250925037200965,1.3724166977453764
+6500,5065027,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)","(('logDensityCentered',), None)",,,13,0,0,0.1718543104805068,1.3714089804753469
+6500,5065027,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1647470724344827,1.3716401243251892
+6500,5065027,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1941188152634771,1.36694202192774
+6500,5065028,cv_1se,"(('DrivAgeBand', 'BonusMalusStep'), None)","((), None)",,,10,0,0,0.164051988948727,1.0151150657613712
+6500,5065028,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0735900471041315,1.0134309196932072
+6500,5065028,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('VehBrandGroup',), None)",,,13,0,0,0.1404305925490021,1.0124659108762637
+6500,5065028,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1613092838911502,1.011925638892203
+6500,5065028,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1894123019659543,1.0117795639260834
+6500,5065029,cv_1se,"(('DrivAgeBand', 'logDensityCentered'), None)","((), None)",,,10,0,0,0.1748836472513352,1.076801065153974
+6500,5065029,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 30)",25.0,30.0,6,0,0,0.0648349705585676,1.0718229743014531
+6500,5065029,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand', 'logDensityCentered'), None)",,,19,0,0,0.1302427695255862,1.0748193465662323
+6500,5065029,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1021156178877925,1.0740296779796945
+6500,5065029,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.156503964811782,1.0771307921744044
+25000,5250000,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand', 'logDensityCentered'), None)",,,19,0,0,0.049471027059298,1.0914638871198885
+25000,5250000,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0258702073426097,1.092232504453604
+25000,5250000,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)",,,20,0,0,0.0530745813394866,1.0917103593595412
+25000,5250000,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0452069147361147,1.0918314109939244
+25000,5250000,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.0726257578300019,1.0929307584689636
+25000,5250001,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.0948414973057261,0.8870742860990747
+25000,5250001,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 20)",25.0,20.0,6,0,0,0.0604121384900903,0.8887418203341633
+25000,5250001,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehPowerBand'), None)","(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'RegionGroup'), None)",,,25,0,0,0.0924565226972803,0.8895302518074605
+25000,5250001,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.056630536368696,0.8883802526759544
+25000,5250001,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.0887623045237984,0.8883721145590905
+25000,5250002,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)","(('DrivAgeBand',), None)",,,19,0,0,0.1405371412277488,0.7870751638363708
+25000,5250002,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.1162300314591133,0.786908041103834
+25000,5250002,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)","(('DrivAgeBand',), None)",,,19,0,0,0.1405371412277488,0.7870751638363708
+25000,5250002,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1350034271809135,0.7873288332314603
+25000,5250002,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1736790768022455,0.7871821516028011
+25000,5250003,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.0925964104514073,1.107539406763676
+25000,5250003,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0196501603780594,1.1059146784975529
+25000,5250003,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)","(('VehAgeBand',), None)",,,16,0,0,0.1078421264408413,1.106521799070693
+25000,5250003,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0778319980148744,1.106250910899454
+25000,5250003,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1046092246346218,1.1040309627090923
+25000,5250004,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.072028346844306,1.0590431951309462
+25000,5250004,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0616018355497528,1.0584298292011212
+25000,5250004,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.072028346844306,1.0590431951309462
+25000,5250004,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0776221307705111,1.0596993518943787
+25000,5250004,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.0874628884690287,1.0606986904329283
+25000,5250005,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0953363466708911,0.924230701994014
+25000,5250005,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0505388526514208,0.9247390057549943
+25000,5250005,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehPowerBand'), None)",,,23,0,0,0.0999791539928935,0.9235271736856484
+25000,5250005,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0953363466708911,0.924230701994014
+25000,5250005,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1110901907913964,0.9245546914049942
+25000,5250006,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","((), None)",,,13,0,0,0.1106935242902156,0.8130088031719067
+25000,5250006,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0548544377486827,0.8137891583440027
+25000,5250006,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","(('DrivAgeBand',), None)",,,20,0,0,0.0946631924182944,0.8137345476052601
+25000,5250006,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0695083326857641,0.814034407084538
+25000,5250006,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1289587229053908,0.8112185476428325
+25000,5250007,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0591438345502703,1.211095223808103
+25000,5250007,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0353597179989435,1.211326261143079
+25000,5250007,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","(('DrivAgeBand', 'logDensityCentered'), None)",,,21,0,0,0.0675292855724424,1.210525716979656
+25000,5250007,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0591438345502703,1.211095223808103
+25000,5250007,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.083343777501253,1.2102909694440949
+25000,5250008,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","((), None)",,,13,0,0,0.1050352911761042,0.7996460155177891
+25000,5250008,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0647470482169474,0.8002246835275998
+25000,5250008,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehPowerBand'), None)","(('DrivAgeBand', 'logDensityCentered'), None)",,,22,0,0,0.0906056861413392,0.7994795077347076
+25000,5250008,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0727599756086691,0.8003206715958743
+25000,5250008,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.116905662976939,0.7989494777920727
+25000,5250009,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand', 'VehBrandGroup'), None)",,,20,0,0,0.0858579155089103,1.242966419486651
+25000,5250009,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.046107073568869,1.2411963322628534
+25000,5250009,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","(('DrivAgeBand', 'VehBrandGroup'), None)",,,22,0,0,0.1008143908029352,1.2428865618765943
+25000,5250009,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0822943633065846,1.243533642202699
+25000,5250009,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1036957239726963,1.241739683172708
+25000,5250010,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0609209382937386,0.9286311035781856
+25000,5250010,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0376306972188462,0.9287876863344536
+25000,5250010,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'RegionGroup'), None)","(('DrivAgeBand',), None)",,,20,0,0,0.0655657745604279,0.9283039386599752
+25000,5250010,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0609209382937386,0.9286311035781856
+25000,5250010,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.073596289357242,0.9287066854197868
+25000,5250011,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehAgeBand'), None)","(('DrivAgeBand',), None)",,,22,0,0,0.0841935847281344,1.1522690990426638
+25000,5250011,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0465168074630883,1.1528941840450204
+25000,5250011,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehAgeBand'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,23,0,0,0.0885846061529284,1.151505705117801
+25000,5250011,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0576630993974166,1.1539724727415548
+25000,5250011,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.0888270376242553,1.1517554488144393
+25000,5250012,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0494574679742152,0.900516406640091
+25000,5250012,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0293087724923946,0.900322243549907
+25000,5250012,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","(('DrivAgeBand',), None)",,,20,0,0,0.0630392194372898,0.9004023817167077
+25000,5250012,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0494574679742152,0.900516406640091
+25000,5250012,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.0663463415455754,0.9015935611999758
+25000,5250013,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","((), None)",,,13,0,0,0.0984220079688876,0.9079318291624512
+25000,5250013,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0418669627363561,0.9101426280922108
+25000,5250013,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","(('DrivAgeBand', 'VehBrandGroup'), None)",,,22,0,0,0.0779798714627669,0.9076014506791412
+25000,5250013,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.070812619957112,0.9085258779792776
+25000,5250013,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1049310927896342,0.9072970345839384
+25000,5250014,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'RegionGroup'), None)","((), None)",,,13,0,0,0.1070043567042394,1.1445412033277045
+25000,5250014,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0607358542800793,1.1447855759382808
+25000,5250014,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'RegionGroup'), None)","(('DrivAgeBand',), None)",,,20,0,0,0.0821047645521824,1.1461185855735097
+25000,5250014,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0747230557095688,1.145234827672633
+25000,5250014,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.110160868383415,1.1452607018898675
+25000,5250015,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.063493489938686,0.9831799836439694
+25000,5250015,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0390934753027451,0.9827564894392784
+25000,5250015,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('BonusMalusStep',), None)",,,12,0,0,0.0655223281200857,0.9833422798992476
+25000,5250015,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.063293748517557,0.9840541595995492
+25000,5250015,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.0989428439145084,0.983508420872612
+25000,5250016,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.0998537174667176,0.8276748375356815
+25000,5250016,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0627347567213522,0.82723641483976
+25000,5250016,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)","(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)",,,22,0,0,0.0941275083089475,0.8272261321203817
+25000,5250016,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0888800727998346,0.8275164193132116
+25000,5250016,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1089417618762667,0.8265293390987654
+25000,5250017,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.1235794507884774,0.7865243756934612
+25000,5250017,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0867144247103543,0.7849894606461264
+25000,5250017,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehGas'), None)","(('RegionGroup',), None)",,,14,0,0,0.129321439277144,0.786170740413837
+25000,5250017,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1015736491061576,0.7856296269557439
+25000,5250017,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1261526676235969,0.786726362769948
+25000,5250018,cv_1se,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0618224242371948,0.881354211939207
+25000,5250018,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","(('DrivAgeBand',), 25)",25.0,25.0,6,0,0,0.0540151458619584,0.8816340763497122
+25000,5250018,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered', 'VehBrandGroup'), None)","(('DrivAgeBand',), None)",,,20,0,0,0.0782972764111211,0.8809242713370381
+25000,5250018,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.0618224242371948,0.881354211939207
+25000,5250018,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1049231857360459,0.8796187502470765
+25000,5250019,cv_1se,"(('DrivAgeBand', 'BonusMalusStep'), None)","((), None)",,,10,0,0,0.1213681241939361,1.4290696152153428
+25000,5250019,cv_merged,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), 25)","((), None)",25.0,,5,0,0,0.077451928644658,1.429555347277658
+25000,5250019,cv_min,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","((), None)",,,11,0,0,0.0900593152142051,1.4316650830760964
+25000,5250019,fixed,"(('DrivAgeBand', 'BonusMalusStep', 'logDensityCentered'), None)","(('DrivAgeBand',), None)",,,18,0,0,0.1001144454830742,1.4323823203631472
+25000,5250019,legacy,"(('DrivAgeBand', 'BonusMalusStep', 'VehAgeBand', 'VehPowerBand', 'VehGas', 'logDensityCentered', 'RegionGroup', 'VehBrandGroup'), None)","(('DrivAgeBand', 'BonusMalusStep'), None)",,,31,0,0,0.1141492831474503,1.4311660096895105

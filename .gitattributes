@@ -1,0 +1,6 @@
+# Preserve exact bytes for the versioned synthetic SHA-256 manifest.
+archive/legacy/** -text
+
+# Preserve approved figures and the archived study input byte for byte.
+docs/figures/*.svg -text
+docs/figures/age_study_runs.csv -text

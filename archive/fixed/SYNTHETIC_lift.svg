@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+<title id="title">Frequenz-Lift | synthetischer Hold-out, Seed 123</title>
+<desc id="desc">Beobachtete Frequenz mit punktweisen 95-%-Poisson-Intervallen und prognostizierte Frequenz in zehn Gruppen.</desc>
+<rect width="800" height="450" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="13" fill="#233647">
+<text x="78" y="32" font-size="21" font-weight="bold">Frequenz-Lift | synthetischer Hold-out</text>
+<text x="78" y="53" fill="#526577">Seed 123 · beobachtete Schäden und Modellprognose</text>
+<circle cx="84" cy="76" r="4" fill="#145B73"/><text x="96" y="81">Beobachtet (95-%-Poisson-Intervalle)</text>
+<path d="M440 76H464" stroke="#B85F28" stroke-width="2.5"/><rect x="449" y="73" width="6" height="6" fill="#B85F28"/><text x="472" y="81">Prognose</text>
+<path d="M78 363.00H752" stroke="#E1E7EC"/><text x="68" y="367.00" text-anchor="end">0.00</text>
+<path d="M78 319.17H752" stroke="#E1E7EC"/><text x="68" y="323.17" text-anchor="end">0.10</text>
+<path d="M78 275.33H752" stroke="#E1E7EC"/><text x="68" y="279.33" text-anchor="end">0.20</text>
+<path d="M78 231.50H752" stroke="#E1E7EC"/><text x="68" y="235.50" text-anchor="end">0.30</text>
+<path d="M78 187.67H752" stroke="#E1E7EC"/><text x="68" y="191.67" text-anchor="end">0.40</text>
+<path d="M78 143.83H752" stroke="#E1E7EC"/><text x="68" y="147.83" text-anchor="end">0.50</text>
+<path d="M78 100.00H752" stroke="#E1E7EC"/><text x="68" y="104.00" text-anchor="end">0.60</text>
+<path d="M78 100V363H752" stroke="#526577" fill="none"/>
+<path d="M78.00 330.09V251.74 M73.00 330.09h10 M73.00 251.74h10" stroke="#145B73" stroke-width="1.5"/><circle cx="78.00" cy="299.31" r="4" fill="#145B73"/><text x="78.00" y="382" text-anchor="middle">1</text>
+<path d="M152.89 341.60V274.17 M147.89 341.60h10 M147.89 274.17h10" stroke="#145B73" stroke-width="1.5"/><circle cx="152.89" cy="316.20" r="4" fill="#145B73"/><text x="152.89" y="382" text-anchor="middle">2</text>
+<path d="M227.78 306.64V212.70 M222.78 306.64h10 M222.78 212.70h10" stroke="#145B73" stroke-width="1.5"/><circle cx="227.78" cy="267.90" r="4" fill="#145B73"/><text x="227.78" y="382" text-anchor="middle">3</text>
+<path d="M302.67 315.27V227.38 M297.67 315.27h10 M297.67 227.38h10" stroke="#145B73" stroke-width="1.5"/><circle cx="302.67" cy="279.49" r="4" fill="#145B73"/><text x="302.67" y="382" text-anchor="middle">4</text>
+<path d="M377.56 334.18V259.69 M372.56 334.18h10 M372.56 259.69h10" stroke="#145B73" stroke-width="1.5"/><circle cx="377.56" cy="305.26" r="4" fill="#145B73"/><text x="377.56" y="382" text-anchor="middle">5</text>
+<path d="M452.44 302.40V205.82 M447.44 302.40h10 M447.44 205.82h10" stroke="#145B73" stroke-width="1.5"/><circle cx="452.44" cy="262.35" r="4" fill="#145B73"/><text x="452.44" y="382" text-anchor="middle">6</text>
+<path d="M527.33 319.31V234.24 M522.33 319.31h10 M522.33 234.24h10" stroke="#145B73" stroke-width="1.5"/><circle cx="527.33" cy="284.94" r="4" fill="#145B73"/><text x="527.33" y="382" text-anchor="middle">7</text>
+<path d="M602.22 302.92V207.16 M597.22 302.92h10 M597.22 207.16h10" stroke="#145B73" stroke-width="1.5"/><circle cx="602.22" cy="263.20" r="4" fill="#145B73"/><text x="602.22" y="382" text-anchor="middle">8</text>
+<path d="M677.11 298.68V200.37 M672.11 298.68h10 M672.11 200.37h10" stroke="#145B73" stroke-width="1.5"/><circle cx="677.11" cy="257.70" r="4" fill="#145B73"/><text x="677.11" y="382" text-anchor="middle">9</text>
+<path d="M752.00 240.08V114.98 M747.00 240.08h10 M747.00 114.98h10" stroke="#145B73" stroke-width="1.5"/><circle cx="752.00" cy="185.51" r="4" fill="#145B73"/><text x="752.00" y="382" text-anchor="middle">10</text>
+<polyline points="78.00,293.90 152.89,286.83 227.78,282.01 302.67,277.56 377.56,273.57 452.44,269.38 527.33,264.50 602.22,256.52 677.11,230.02 752.00,167.76" stroke="#B85F28" stroke-width="2.5" fill="none"/>
+<rect x="75.00" y="290.90" width="6" height="6" fill="#B85F28"/>
+<rect x="149.89" y="283.83" width="6" height="6" fill="#B85F28"/>
+<rect x="224.78" y="279.01" width="6" height="6" fill="#B85F28"/>
+<rect x="299.67" y="274.56" width="6" height="6" fill="#B85F28"/>
+<rect x="374.56" y="270.57" width="6" height="6" fill="#B85F28"/>
+<rect x="449.44" y="266.38" width="6" height="6" fill="#B85F28"/>
+<rect x="524.33" y="261.50" width="6" height="6" fill="#B85F28"/>
+<rect x="599.22" y="253.52" width="6" height="6" fill="#B85F28"/>
+<rect x="674.11" y="227.02" width="6" height="6" fill="#B85F28"/>
+<rect x="749.00" y="164.76" width="6" height="6" fill="#B85F28"/>
+<text x="415" y="410" text-anchor="middle">Gruppen nach geschätzter Frequenz (annähernd gleiche Exposure)</text>
+<text transform="translate(20 232) rotate(-90)" text-anchor="middle">Schäden je Risikojahr</text>
+<text x="78" y="435" font-size="11" fill="#526577">Intervalle: bedingte Stichprobenunsicherheit, keine Parameterschätzunsicherheit.</text>
+</g></svg>

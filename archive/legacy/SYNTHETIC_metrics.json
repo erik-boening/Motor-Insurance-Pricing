@@ -1,0 +1,42 @@
+{
+  "SYNTHETIC_TEST_ONLY": true,
+  "seed": 123,
+  "generated_policies": 6500,
+  "fixed_gamma_step": 2,
+  "cap_quantile": 0.995,
+  "metrics": {
+    "train": {
+      "policies": 5200,
+      "exposure": 3370.0782530910396,
+      "observed_count": 776,
+      "expected_count": 775.9999999999995,
+      "observed_claim_eur": 3461432.810303015,
+      "expected_claim_eur": 3461432.810303015,
+      "actual_expected_frequency": 1.0000000000000007,
+      "actual_expected_premium": 1.0,
+      "poisson_deviance": 0.5661836977712669,
+      "poisson_null_deviance": 0.583385350141933,
+      "gamma_deviance": 0.44567598949802223,
+      "mean_observed_pure_premium_eur": 1027.1075477633747,
+      "mean_predicted_pure_premium_eur": 1027.1075477633747
+    },
+    "test": {
+      "policies": 1300,
+      "exposure": 834.9761402352218,
+      "observed_count": 173,
+      "expected_count": 196.09313964671975,
+      "observed_claim_eur": 660787.5470175724,
+      "expected_claim_eur": 874897.2642335261,
+      "actual_expected_frequency": 0.8822338217016454,
+      "actual_expected_premium": 0.7552744465334117,
+      "poisson_deviance": 0.5446003611860204,
+      "poisson_null_deviance": 0.5582921987989404,
+      "gamma_deviance": 0.49808855560740417,
+      "mean_observed_pure_premium_eur": 791.384945240976,
+      "mean_predicted_pure_premium_eur": 1047.8110955207153,
+      "gini_frequency": 0.1510788946701952,
+      "gini_pure_premium": 0.15273099083676844,
+      "tweedie_deviance_p1_5": 148.31569208377155
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "SYNTHETIC_TEST_ONLY": true,
+  "source_commit": "7276f54341cb91dd305b4bb619bee84336775eca",
+  "generated_policies": 6500,
+  "seed": 123,
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.10.8",
+    "openpyxl": "3.1.5"
+  },
+  "sha256": {
+    "SYNTHETIC_report.md": "609347b3159412e8daee12b693d60b2688354d2a6c50d5afeb3265c7fb1797d8",
+    "SYNTHETIC_metrics.json": "7dd681dce9ee1ef2a5a01f8edc5ee6a86ba0fdaeb4b510c097d3eaff90e54184",
+    "SYNTHETIC_tariff.csv": "911340787d9b6d7a2dcbbcd564fc51ab360bf0a86098402d8f61528d3b7a63b8",
+    "SYNTHETIC_frequency_models.csv": "ad581d4c6c90103e55707d5395c0500ffc88ae229e700be07f1ed095ef805cae",
+    "SYNTHETIC_severity_models.csv": "7e8314088da065b8c103f1ffc1ca45cb6498aeb27f2d76e0819704c43d29e1ee",
+    "SYNTHETIC_cv_folds.csv": "1b4e12b71801784412190456b7ae1ef196cece1a100b00c45ebe1d278f7b5797",
+    "SYNTHETIC_cv_ranking.csv": "5e9940c19b187a656daaa2a48dcc7b538201ffe89318b19674dc1f67d08dfedc",
+    "SYNTHETIC_calculator.xlsx": "f8bd6dfc6359d9b74a147b0b6c266b143c7533a44667e5266484e04c85fbca43",
+    "SYNTHETIC_lift.png": "a667341c3b87e189a811bc3dcc4dd9eb8be3ecbeb7b7462ebac8a19fe7097e04",
+    "SYNTHETIC_lorenz.png": "25231844d6d9c9b1590631e54a56c83e29bb30a67c2bd7cbfc3df875d6955498"
+  }
+}

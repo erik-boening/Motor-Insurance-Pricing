@@ -1,0 +1,6 @@
+feature,level,frequency_factor,severity_factor
+DrivAge,18,1.0,1.0
+DrivAge,26,0.47610425707076326,1.0
+DrivAge,31,0.47610425707076326,0.8315082191493283
+BonusMalusStep,unit,1.032528057052095,1.0
+logDensityCentered,unit,1.0430690457286054,1.0
