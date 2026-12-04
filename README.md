@@ -6,10 +6,10 @@ Eine Fallstudie zur Schätzung des jährlichen Schadenbedarfs in der Kfz-Haftpfl
 
 - **Fragestellung:** Wie lassen sich Schadenhäufigkeit und Schadenhöhe zu einem risikogerechten Schadenbedarf verbinden?
 - **Methodik:** Poisson- und Gamma-GLMs, Kreuzvalidierung und separater Großschadenzuschlag.
-- **Ergebnis:** In 30 simulierten Beständen mit je 6.500 Policen erzielt das sparsame Auswahlverfahren mit generatorinformierter Kandidatenmenge einen medianen relativen RMSE des Schadenbedarfs von 9,90 % bei sechs Parametern (historischer Vergleichstarif: 18,66 % und 31 Parameter).
+- **Ergebnis:** In 30 simulierten Beständen mit je 6.500 Policen sinkt der mediane relative RMSE des Schadenbedarfs bei gleicher Auswahlregel von 17,37 % auf 9,90 %, wenn die Kandidatenmenge eine generatorkonsistente Altersgrenze enthält; das gewählte Modell benötigt sechs Parameter (historischer Volltarif: 18,66 % bei 31 Parametern).
 - **Anwendung:** [Interaktiver Excel-Tarifrechner](tariff/SYNTHETIC_calculator.xlsx) mit sichtbarem Rechenweg.
 
-Der Vergleich umfasst sowohl eine erweiterte, in Kenntnis des Generators entworfene Kandidatenmenge als auch eine andere Großschadenallokation. Er isoliert nicht den Effekt der Kreuzvalidierung und ist keine externe Validierung.
+Die erweiterte Kandidatenmenge wurde in Kenntnis des Generators entworfen; der Vergleich isoliert daher nicht den Effekt der Kreuzvalidierung und ist keine externe Validierung. Gegenüber dem historischen Volltarif ändert sich zusätzlich die Großschadenallokation.
 
 ## Tarifrechner
 
